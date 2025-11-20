@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patrick Riedl | Developer</title>
+    <!-- Modern, readable fonts: Inter for body, Poppins for headings -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Use Font Awesome free CSS for icons (no kit required) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">PR<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Über mich</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="neon-text">Patrick Riedl</h1>
+            <h2 class="typewriter-text">Student @ <span class="highlight">HTL Donaustadt</span></h2>
+            <p class="subtitle">Software Development | Web Technologies | IT-Security</p>
+            <a href="#contact" class="cta-button">Let's Code</a>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title">Profile<span class="neon-line">_</span></h2>
+        <div class="card">
+            <p>
+                Hi, ich bin Patrick, 18 Jahre alt und leidenschaftlicher Entwickler. 
+                Zurzeit besuche ich die <strong>HTL Donaustadt</strong> in Wien. 
+                Ich liebe es, komplexe Probleme durch sauberen Code zu lösen. 
+                Wenn ich nicht gerade programmiere, beschäftige ich mich mit neuen Tech-Trends 
+                und optimiere meine Workflows.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title">Tech Stack<span class="neon-line">_</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card">Java</div>
+            <div class="skill-card">HTML / CSS / JS</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">SQL / Databases</div>
+            <div class="skill-card">Git & GitHub</div>
+            <div class="skill-card" style="border-color: var(--neon-red);">I use Arch btw</div>
+        </div>
+    </section>
+
+<section id="tools" class="container">
+        <h2 class="section-title">Dev Arsenal<span class="neon-line">_</span></h2>
+        <div class="skills-grid">
+            <div class="tool-card">
+                <i class="fas fa-code"></i>
+                <span>IntelliJ IDEA</span>
+            </div>
+            <div class="tool-card">
+                <i class="fas fa-laptop-code"></i>
+                <span>VS Code</span>
+            </div>
+            <div class="tool-card">
+                <i class="fas fa-coffee"></i>
+                <span>NetBeans</span>
+            </div>
+            
+            <div class="tool-card">
+                <i class="fab fa-docker"></i>
+                <span>Docker</span>
+            </div>
+            <div class="tool-card">
+                <i class="fab fa-node-js"></i>
+                <span>Node.js</span>
+            </div>
+            <div class="tool-card">
+                <i class="fas fa-server"></i>
+                <span>XAMPP</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="container">
+        <h2 class="section-title">Practical Ops<span class="neon-line">_</span></h2>
+        <div class="skills-grid">
+            
+            <div class="card">
+                <h3 style="color: var(--neon-red); margin-bottom: 10px;">Server Administration</h3>
+                <p style="font-size: 0.9rem; color: #aaa;">
+                    Verwaltung von Linux-Servern (Headless). Einrichtung von SSH, Firewalls (UFW/iptables) 
+                    und Cronjobs. Automatisierung von Updates und Backups.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 style="color: var(--neon-red); margin-bottom: 10px;">Network Engineering</h3>
+                <p style="font-size: 0.9rem; color: #aaa;">
+                    Konfiguration von Heimnetzwerken und kleineren LANs. Erfahrung mit Subnetting, 
+                    DNS-Konfiguration (Pi-hole/AdGuard) und VPN-Tunneling.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 style="color: var(--neon-red); margin-bottom: 10px;">Hardware & Maintenance</h3>
+                <p style="font-size: 0.9rem; color: #aaa;">
+                    Zusammenbau und Upgrade von Workstations. Fehleranalyse bei Hardware-Defekten. 
+                    Deployment von VMs (Virtual Machines) und Containern.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2 class="section-title">Connect<span class="neon-line">_</span></h2>
+        <div class="contact-links">
+            <a href="mailto:riedl.patrick1707@gmail.com" class="contact-btn">Email Senden</a>
+            <a href="https://github.com/PatrickMagAnime" target="_blank" class="contact-btn">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" class="contact-btn">LinkedIn (Noch nicht da)</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            &copy; 2025 Patrick Riedl
+            <span style="margin: 0 10px; color: #555;">|</span> 
+            <a href="legal.html" class="footer-link">Impressum & Datenschutz</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
